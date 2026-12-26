@@ -650,13 +650,24 @@
    "previa": "midia/previa_clip-cellbit-1.mp4",
    "teste": false,
    "oculto": false
+  },
+  {
+   "id": "gameplay-um-minuto-e-meio-364e",
+   "tipo": "arquivo",
+   "arquivo": "midia/gameplay-um-minuto-e-meio-364e.mp4",
+   "titulo": "Gameplay Gilla VR",
+   "tituloEn": "Gilla VR Gameplay",
+   "nicho": "pop",
+   "canal": "",
+   "vertical": false,
+   "duracao": 95,
+   "views": 0,
+   "data": "2026-12-26",
+   "capa": "midia/capas/gameplay-um-minuto-e-meio-364e.jpg",
+   "previa": "midia/previa_gameplay-um-minuto-e-meio-364e.mp4",
+   "teste": false,
+   "oculto": false
   }
  ],
- "depoimentos": [
-  {
-   "nome": "cu",
-   "canal": "cu",
-   "texto": "cu"
-  }
- ]
+ "depoimentos": []
 }
