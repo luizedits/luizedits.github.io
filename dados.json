@@ -652,5 +652,11 @@
    "oculto": false
   }
  ],
- "depoimentos": []
+ "depoimentos": [
+  {
+   "nome": "cu",
+   "canal": "cu",
+   "texto": "cu"
+  }
+ ]
 }
