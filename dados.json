@@ -66,8 +66,9 @@
  ],
  "destaques": [
   "gameplay-um-minuto-e-meio-364e",
-  "key-art-1",
+  "tutorial-wave-warp-29f0",
   "test-video-4",
+  "key-art-1",
   "test-douglas",
   "clip-cellbit-1",
   "yt_hxicTer3SHQ",
@@ -666,6 +667,23 @@
    "data": "2026-12-26",
    "capa": "midia/capas/gameplay-um-minuto-e-meio-364e.jpg",
    "previa": "midia/previa_gameplay-um-minuto-e-meio-364e.mp4",
+   "teste": false,
+   "oculto": false
+  },
+  {
+   "id": "tutorial-wave-warp-29f0",
+   "tipo": "arquivo",
+   "arquivo": "midia/tutorial-wave-warp-29f0.mp4",
+   "titulo": "Como fazer o efeito de onda no Premiere Pro em menos de 1 minuto",
+   "tituloEn": "How to create a wave effect in Premiere Pro in less than 1 minute",
+   "nicho": "",
+   "canal": "",
+   "vertical": true,
+   "duracao": 32,
+   "views": 0,
+   "data": "2026-12-28",
+   "capa": "midia/capas/tutorial-wave-warp-29f0.jpg",
+   "previa": "midia/previa_tutorial-wave-warp-29f0.mp4",
    "teste": false,
    "oculto": false
   }
