@@ -62,12 +62,18 @@
    "nome": "Remonsth",
    "url": "https://www.youtube.com/@RemonsthOFC",
    "foto": "midia/canal_remonsth.jpg"
+  },
+  {
+   "id": "lipeeditor",
+   "nome": "Lipe",
+   "url": "https://www.youtube.com/@lipeeditor",
+   "foto": "midia/canal_lipeeditor.jpg"
   }
  ],
  "destaques": [
   "gameplay-um-minuto-e-meio-364e",
-  "tutorial-wave-warp-29f0",
   "test-video-4",
+  "yt_PmNLIc6ZuJY",
   "key-art-1",
   "test-douglas",
   "clip-cellbit-1",
@@ -671,19 +677,18 @@
    "oculto": false
   },
   {
-   "id": "tutorial-wave-warp-29f0",
-   "tipo": "arquivo",
-   "arquivo": "midia/tutorial-wave-warp-29f0.mp4",
-   "titulo": "Como fazer o efeito de onda no Premiere Pro em menos de 1 minuto",
-   "tituloEn": "How to create a wave effect in Premiere Pro in less than 1 minute",
-   "nicho": "",
-   "canal": "",
+   "id": "yt_PmNLIc6ZuJY",
+   "tipo": "youtube",
+   "yt": "PmNLIc6ZuJY",
+   "titulo": "como fazer texto com efeito de ondinha no premiere pro",
+   "nicho": "pop",
+   "canal": "lipeeditor",
    "vertical": true,
    "duracao": 32,
-   "views": 0,
-   "data": "2026-12-28",
-   "capa": "midia/capas/tutorial-wave-warp-29f0.jpg",
-   "previa": "midia/previa_tutorial-wave-warp-29f0.mp4",
+   "views": 1566,
+   "data": "2026-12-29",
+   "capa": "midia/capas/yt_PmNLIc6ZuJY.jpg",
+   "previa": "",
    "teste": false,
    "oculto": false
   }
